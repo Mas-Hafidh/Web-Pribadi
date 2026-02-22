@@ -1,0 +1,33 @@
+# Environment files
+.env
+.env.backup
+
+# Dependencies
+/vendor/
+node_modules/
+
+# Uploads
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# Storage
+/storage/*.key
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+*.cache
